@@ -1,0 +1,27 @@
+{
+  "comment": "Guardian App - Ring Beacon BC57291D4887",
+  "mqtt_settings": {
+    "broker": "1cc440b35446481ebf2f16e1d34b43ab.s1.eu.hivemq.cloud",
+    "port": 8883,
+    "username": "guardian-app",
+    "password": "Micgi1075$",
+    "use_tls": true
+  },
+  "beacon_password": "0000000000000000",
+  "response_timeout": 30,
+  "commands": [
+    {
+      "type": "ring",
+      "beacons": [
+        "BC57291D4887"
+      ],
+      "parameters": {
+        "ringTime": 10000,
+        "ringType": 2,
+        "ledOn": 200,
+        "ledOff": 1800,
+        "delayBetween": 0.5
+      }
+    }
+  ]
+}
